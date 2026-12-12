@@ -65,7 +65,7 @@
   /*
    * Photo slots: try <slot>.jpg first, fall back to <slot>.svg.
    * The workshop lead can drop in real photos with no code changes.
-   * Each slot is probed once and the answer is reused for every <img>.
+   * Each slot is probed once and the result is reused for every <img>.
    */
   var photoState = {};
 
@@ -277,6 +277,8 @@
 
     $("nav-prev").disabled = index <= 0;
     $("nav-next").disabled = index >= posts.length - 1;
+    // If the focused arrow just became disabled, keep focus inside the dialog.
+    if (document.activeElement && document.activeElement.disabled) dialog.focus();
 
     dialog.scrollTop = 0;
     var body = dialog.querySelector(".post__body");
@@ -289,7 +291,7 @@
     if (!wasOpen) {
       modal.hidden = false;
       document.documentElement.classList.add("modal-open");
-      $("main").setAttribute("aria-hidden", "true");
+      setBackgroundInert(true);
       dialog.focus();
     }
   }
@@ -298,12 +300,23 @@
     if (modal.hidden) return;
     modal.hidden = true;
     document.documentElement.classList.remove("modal-open");
-    $("main").removeAttribute("aria-hidden");
+    setBackgroundInert(false);
     // Return focus to the tile of the post that was last shown.
     var tile = current ? $("tile-" + current.id) : lastTile;
     if (tile) tile.focus({ preventScroll: false });
     current = null;
     openedFromPage = false;
+  }
+
+  // Hide the page behind the modal from keyboard and screen readers.
+  function setBackgroundInert(on) {
+    ["main", "appbar"].forEach(function (id) {
+      var node = $(id);
+      if (!node) return;
+      node.inert = on;
+      if (on) node.setAttribute("aria-hidden", "true");
+      else node.removeAttribute("aria-hidden");
+    });
   }
 
   function clearHash() {
@@ -339,21 +352,19 @@
     else hideModal();
   }
 
+  // Tab cycles through the dialog's own buttons only (close, arrows, like).
   function trapFocus(e) {
     var items = Array.prototype.filter.call(
-      dialog.querySelectorAll("button:not(:disabled), [href], [tabindex]:not([tabindex='-1'])"),
-      function (n) { return n.offsetParent !== null || getComputedStyle(n).position === "fixed"; }
+      dialog.querySelectorAll("button:not(:disabled), [href]"),
+      function (n) { return n.getClientRects().length > 0; }
     );
     if (!items.length) return;
-    var first = items[0];
-    var last = items[items.length - 1];
-    if (e.shiftKey && (document.activeElement === first || document.activeElement === dialog)) {
-      e.preventDefault();
-      last.focus();
-    } else if (!e.shiftKey && document.activeElement === last) {
-      e.preventDefault();
-      first.focus();
-    }
+    e.preventDefault();
+    var i = items.indexOf(document.activeElement);
+    var next = e.shiftKey
+      ? items[i <= 0 ? items.length - 1 : i - 1]
+      : items[i < 0 || i >= items.length - 1 ? 0 : i + 1];
+    next.focus();
   }
 
   function bindModal() {

@@ -20,4 +20,4 @@ Save each AI-generated photo as `site/assets/photos/<slot>.jpg` (for example `po
 - [docs/photo-prompts.md](docs/photo-prompts.md): image generator prompts and photo swap steps
 - [CLAUDE.md](CLAUDE.md): working rules for this repo
 
-> Status: spec and scaffolding are in place; the site build hasn't started yet.
+> Status: phases 1-5 are built (profile site, post detail view, placeholder art, answer key, worksheet) and verified. Next: the GitHub Pages workflow and offline zip (phase 6).
