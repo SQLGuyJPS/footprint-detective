@@ -35,6 +35,9 @@ facilitator/              # Not deployed. Printable facilitator materials.
   answer-key.html
   worksheet.html
   data/clues.js           # Clue catalog + misuse + fixes: window.FOOTPRINT_CLUES
+.github/
+  workflows/pages.yml     # Checks site/, deploys it to GitHub Pages, builds the offline zip
+  scripts/                # check-site.sh (pre-publish safety check), build-offline-zip.sh
 docs/
   SPEC.md                 # Project spec (source of truth)
   photo-prompts.md        # Image generator prompts + photo swap steps
@@ -57,6 +60,7 @@ docs/
 - Local server: `cd site && python3 -m http.server 8000`, then open http://localhost:8000.
 - Before calling UI work done, check it both from `file://` and over HTTP, at 390 px, 768 px, 1280 px, and 1920 px widths. Playwright and Chromium are available in the cloud dev environment for screenshots.
 - Make sure the network panel shows no requests leaving the site.
+- Run `bash .github/scripts/check-site.sh` before pushing. The deploy workflow runs the same check and refuses to publish if it fails.
 
 ## Scope reminders
 
