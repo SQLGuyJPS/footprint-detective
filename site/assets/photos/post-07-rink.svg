@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080">
+  <!-- Placeholder: post 7, Frostline Ice Arena entrance at night (fictional rink). Replace with post-07-rink.jpg. -->
+  <defs>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121c38"/><stop offset=".6" stop-color="#3b3f6b"/><stop offset="1" stop-color="#d98058"/></linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+    <radialGradient id="lamp"><stop offset="0" stop-color="#fff2c0" stop-opacity=".9"/><stop offset="1" stop-color="#fff2c0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#dusk)"/>
+  <g fill="#fff" opacity=".8"><circle cx="120" cy="80" r="3"/><circle cx="300" cy="140" r="2"/><circle cx="520" cy="60" r="3"/><circle cx="760" cy="120" r="2"/><circle cx="960" cy="70" r="3"/><circle cx="860" cy="210" r="2"/></g>
+  <!-- arena building -->
+  <path d="M40 360c200-90 800-90 1000 0v440H40z" fill="#36465b"/>
+  <path d="M40 360c200-90 800-90 1000 0v26c-200-86-800-86-1000 0z" fill="#4c6078"/>
+  <g fill="#ffe39a" opacity=".75"><rect x="80" y="520" width="90" height="50" rx="4"/><rect x="190" y="520" width="90" height="50" rx="4"/><rect x="800" y="520" width="90" height="50" rx="4"/><rect x="910" y="520" width="90" height="50" rx="4"/></g>
+  <!-- lit sign -->
+  <rect x="150" y="370" width="780" height="120" rx="14" fill="#0b1626" stroke="#8fdcff" stroke-width="6"/>
+  <text x="565" y="452" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="700" font-size="64" fill="#7fd8ff" text-anchor="middle" textLength="660" lengthAdjust="spacingAndGlyphs" filter="url(#glow)">FROSTLINE ICE ARENA</text>
+  <text x="565" y="452" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="700" font-size="64" fill="#eefbff" text-anchor="middle" textLength="660" lengthAdjust="spacingAndGlyphs">FROSTLINE ICE ARENA</text>
+  <g stroke="#bfeeff" stroke-width="5" stroke-linecap="round"><path d="M188 400v60M162 415l52 30M162 445l52-30"/></g>
+  <!-- entrance -->
+  <path d="M370 525h340l30 40H340z" fill="#24303f"/>
+  <rect x="390" y="565" width="300" height="235" fill="#ffe7a3"/>
+  <path d="M465 565v235M540 565v235M615 565v235" stroke="#5a6676" stroke-width="8"/>
+  <path d="M390 565h300" stroke="#5a6676" stroke-width="8"/>
+  <!-- lot lights -->
+  <circle cx="40" cy="560" r="120" fill="url(#lamp)"/><path d="M36 560h8v300h-8z" fill="#1a1f29"/><rect x="20" y="550" width="40" height="14" rx="6" fill="#fff6d0"/>
+  <circle cx="1040" cy="560" r="120" fill="url(#lamp)"/><path d="M1036 560h8v300h-8z" fill="#1a1f29"/><rect x="1020" y="550" width="40" height="14" rx="6" fill="#fff6d0"/>
+  <!-- parking lot -->
+  <path d="M0 800h1080v280H0z" fill="#2a2d34"/>
+  <path d="M390 800h300l60 280H330z" fill="#ffe7a3" opacity=".12"/>
+  <g stroke="#e8e8e0" stroke-width="6" opacity=".6"><path d="M80 880 40 1080M240 880 220 1080"/></g>
+  <!-- sticks leaning on the bench -->
+  <path d="M520 1060 640 700" stroke="#c9a46a" stroke-width="16" stroke-linecap="round"/>
+  <path d="M470 1060h70l-10 16h-70z" fill="#1b1b1b"/>
+  <path d="M580 1060 690 700" stroke="#d8d8d8" stroke-width="16" stroke-linecap="round"/>
+  <path d="M530 1060h70l-10 16h-70z" fill="#1b1b1b"/>
+  <!-- bench and hockey bag -->
+  <path d="M600 930h440v28H600z" fill="#8a6a52"/>
+  <path d="M620 958h20v100h-20zM1000 958h20v100h-20z" fill="#5a4a3c"/>
+  <rect x="640" y="810" width="360" height="125" rx="50" fill="#1d4d33"/>
+  <path d="M650 860h340" stroke="#f2b632" stroke-width="14"/>
+  <path d="M760 815c20-40 120-40 140 0" fill="none" stroke="#14351f" stroke-width="16"/>
+</svg>

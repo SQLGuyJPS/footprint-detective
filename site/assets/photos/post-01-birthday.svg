@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080">
+  <!-- Placeholder: post 1, birthday cake with "15" candles (fictional). Replace with post-01-birthday.jpg. -->
+  <rect width="1080" height="1080" fill="#f6e2c8"/>
+  <path d="M0 0h1080v90H0z" fill="#efd3b1"/>
+  <!-- bunting -->
+  <path d="M0 120q540 120 1080 0" fill="none" stroke="#a5795a" stroke-width="5"/>
+  <g stroke="none">
+    <path d="M60 128l60 8-24 58Z" fill="#ff6f61"/>
+    <path d="M200 148l60 6-28 56Z" fill="#4aa3d8"/>
+    <path d="M340 160l60 4-30 56Z" fill="#f2b632"/>
+    <path d="M480 166h60l-30 56Z" fill="#ff6f61"/>
+    <path d="M620 164l60-4-26 56Z" fill="#4aa3d8"/>
+    <path d="M760 156l60-6-24 58Z" fill="#f2b632"/>
+    <path d="M900 140l60-10-20 58Z" fill="#ff6f61"/>
+  </g>
+  <!-- balloons -->
+  <path d="M150 470q30 140-10 290" fill="none" stroke="#8a6a52" stroke-width="4"/>
+  <ellipse cx="150" cy="390" rx="80" ry="95" fill="#ff6f61"/>
+  <path d="M140 478h20l-10 16Z" fill="#ff6f61"/>
+  <path d="M930 460q-30 150 10 300" fill="none" stroke="#8a6a52" stroke-width="4"/>
+  <ellipse cx="930" cy="380" rx="80" ry="95" fill="#4aa3d8"/>
+  <path d="M920 468h20l-10 16Z" fill="#4aa3d8"/>
+  <ellipse cx="120" cy="365" rx="18" ry="28" fill="#fff" opacity=".45"/>
+  <ellipse cx="900" cy="355" rx="18" ry="28" fill="#fff" opacity=".45"/>
+  <!-- table -->
+  <path d="M0 760h1080v320H0z" fill="#b98457"/>
+  <path d="M0 760h1080v18H0z" fill="#a37149"/>
+  <!-- paper plates -->
+  <ellipse cx="130" cy="900" rx="110" ry="40" fill="#fdfdfd" stroke="#e1d4c4" stroke-width="6"/>
+  <ellipse cx="950" cy="910" rx="110" ry="40" fill="#fdfdfd" stroke="#e1d4c4" stroke-width="6"/>
+  <!-- cake stand -->
+  <ellipse cx="540" cy="900" rx="330" ry="55" fill="#e9eef0"/>
+  <path d="M250 885h580v20H250z" fill="#d5dde0"/>
+  <!-- cake -->
+  <path d="M300 640h480v230c0 22-107 40-240 40s-240-18-240-40Z" fill="#6b3f2a"/>
+  <path d="M300 740c80 22 400 22 480 0v26c-80 22-400 22-480 0Z" fill="#f5e6d6"/>
+  <ellipse cx="540" cy="640" rx="240" ry="48" fill="#4e2c1c"/>
+  <path d="M300 640c0 40 30 70 40 30s30 50 50 10 30 40 50 5 40 45 60 5 30 40 50 0 40 45 60 5 30 40 50 0 30 30 50-5 30 40 50 0 20 30 20-50" fill="#4e2c1c"/>
+  <g fill="#ff6f61"><circle cx="380" cy="630" r="9"/><circle cx="700" cy="628" r="9"/><circle cx="460" cy="655" r="9"/><circle cx="620" cy="652" r="9"/></g>
+  <g fill="#f2b632"><circle cx="420" cy="622" r="8"/><circle cx="660" cy="620" r="8"/><circle cx="540" cy="668" r="8"/></g>
+  <!-- "15" number candles -->
+  <g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="700" text-anchor="middle">
+    <text x="455" y="640" font-size="250" fill="#4aa3d8" stroke="#ffffff" stroke-width="10" paint-order="stroke">1</text>
+    <text x="625" y="640" font-size="250" fill="#ff6f61" stroke="#ffffff" stroke-width="10" paint-order="stroke">5</text>
+  </g>
+  <!-- wicks and flames -->
+  <path d="M455 452v-28M625 452v-28" stroke="#3a2a1e" stroke-width="5"/>
+  <path d="M455 360c22 26 26 50 0 64-26-14-22-38 0-64Z" fill="#ffb02e"/>
+  <path d="M455 388c10 12 12 24 0 32-12-8-10-20 0-32Z" fill="#fff2a8"/>
+  <path d="M625 360c22 26 26 50 0 64-26-14-22-38 0-64Z" fill="#ffb02e"/>
+  <path d="M625 388c10 12 12 24 0 32-12-8-10-20 0-32Z" fill="#fff2a8"/>
+  <circle cx="455" cy="395" r="60" fill="#ffd46b" opacity=".18"/>
+  <circle cx="625" cy="395" r="60" fill="#ffd46b" opacity=".18"/>
+  <!-- confetti -->
+  <g fill="#ff6f61"><rect x="260" y="960" width="18" height="8" transform="rotate(25 269 964)"/><rect x="760" y="990" width="18" height="8" transform="rotate(-30 769 994)"/></g>
+  <g fill="#4aa3d8"><rect x="380" y="1010" width="18" height="8" transform="rotate(-15 389 1014)"/><rect x="840" y="830" width="18" height="8" transform="rotate(40 849 834)"/></g>
+  <g fill="#f2b632"><rect x="620" y="1020" width="18" height="8" transform="rotate(10 629 1024)"/><rect x="220" y="820" width="18" height="8" transform="rotate(-40 229 824)"/></g>
+</svg>

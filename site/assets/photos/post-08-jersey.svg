@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080">
+  <!-- Placeholder: post 8, Mason from behind on the ice in his WHITAKER 44 jersey (fictional team). Replace with post-08-jersey.jpg. -->
+  <defs>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <rect width="1080" height="1080" fill="#262c38"/>
+  <!-- crowd -->
+  <g filter="url(#soft)" opacity=".85">
+    <g fill="#c9a46a"><circle cx="60" cy="120" r="26"/><circle cx="250" cy="90" r="26"/><circle cx="480" cy="130" r="26"/><circle cx="700" cy="100" r="26"/><circle cx="900" cy="130" r="26"/><circle cx="160" cy="250" r="26"/><circle cx="380" cy="260" r="26"/><circle cx="600" cy="240" r="26"/><circle cx="820" cy="260" r="26"/><circle cx="1020" cy="240" r="26"/></g>
+    <g fill="#2f7d4c"><rect x="30" y="150" width="60" height="70" rx="20"/><rect x="450" y="160" width="60" height="70" rx="20"/><rect x="870" y="160" width="60" height="70" rx="20"/><rect x="350" y="290" width="60" height="60" rx="20"/></g>
+    <g fill="#f2b632"><rect x="220" y="120" width="60" height="70" rx="20"/><rect x="670" y="130" width="60" height="70" rx="20"/><rect x="790" y="290" width="60" height="60" rx="20"/></g>
+    <g fill="#8090a8"><rect x="130" y="280" width="60" height="60" rx="20"/><rect x="570" y="270" width="60" height="70" rx="20"/><rect x="990" y="270" width="60" height="70" rx="20"/></g>
+  </g>
+  <!-- boards and glass -->
+  <path d="M0 340h1080v40H0z" fill="#9fb3c4" opacity=".35"/>
+  <path d="M0 380h1080v140H0z" fill="#f4f6f8"/>
+  <g fill="#dde6ec"><rect x="20" y="398" width="220" height="80" rx="6"/><rect x="290" y="398" width="220" height="80" rx="6"/><rect x="570" y="398" width="220" height="80" rx="6"/><rect x="840" y="398" width="220" height="80" rx="6"/></g>
+  <path d="M0 500h1080v20H0z" fill="#f2b632"/>
+  <!-- ice -->
+  <path d="M0 520h1080v560H0z" fill="#eef6fb"/>
+  <path d="M0 700h1080v22H0z" fill="#3a6fc4" opacity=".75"/>
+  <path d="M0 960h1080v18H0z" fill="#d23b2f" opacity=".6"/>
+  <ellipse cx="200" cy="860" rx="160" ry="50" fill="none" stroke="#d23b2f" stroke-width="6" opacity=".5"/>
+  <!-- blurred teammates -->
+  <g filter="url(#soft)" opacity=".8">
+    <rect x="40" y="560" width="120" height="180" rx="40" fill="#1f6b3a"/><circle cx="100" cy="545" r="38" fill="#163f27"/><rect x="55" y="740" width="90" height="90" fill="#163f27"/>
+    <rect x="920" y="580" width="110" height="170" rx="40" fill="#1f6b3a"/><circle cx="975" cy="565" r="36" fill="#163f27"/><rect x="935" y="750" width="80" height="80" fill="#163f27"/>
+  </g>
+  <!-- Mason, arms up, seen from behind -->
+  <path d="M420 990h80v-190h-80zM580 990h80v-190h-80z" fill="#e9eef2"/>
+  <path d="M410 990h100v30H410zM570 990h100v30H570z" fill="#1b1b1b"/>
+  <path d="M400 1030h125M560 1030h125" stroke="#c0c8cf" stroke-width="8" stroke-linecap="round"/>
+  <path d="M390 780h300v110H390z" fill="#163f27"/>
+  <path d="M380 480c0-30 60-55 160-55s160 25 160 55l20 330H360Z" fill="#1f6b3a"/>
+  <path d="M362 760h356v24H362zM360 800h360v14H360z" fill="#f2b632"/>
+  <!-- arms raised -->
+  <path d="M400 480 260 210" stroke="#1f6b3a" stroke-width="96" stroke-linecap="round"/>
+  <path d="M680 480 820 210" stroke="#1f6b3a" stroke-width="96" stroke-linecap="round"/>
+  <path d="M300 287 340 266M740 266 780 287" stroke="#f2b632" stroke-width="22"/>
+  <rect x="210" y="130" width="96" height="100" rx="30" fill="#163f27"/>
+  <rect x="774" y="130" width="96" height="100" rx="30" fill="#163f27"/>
+  <path d="M822 150 900 20" stroke="#2b2b2b" stroke-width="18" stroke-linecap="round"/>
+  <!-- helmet -->
+  <circle cx="540" cy="380" r="82" fill="#163f27"/>
+  <path d="M460 395h160" stroke="#0f2c1b" stroke-width="10"/>
+  <!-- nameplate and number -->
+  <text x="540" y="530" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="700" font-size="62" fill="#ffffff" stroke="#f2b632" stroke-width="3" text-anchor="middle" textLength="300" lengthAdjust="spacingAndGlyphs">WHITAKER</text>
+  <text x="540" y="730" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="700" font-size="220" fill="#ffffff" stroke="#f2b632" stroke-width="10" paint-order="stroke" text-anchor="middle" textLength="250" lengthAdjust="spacingAndGlyphs">44</text>
+</svg>
