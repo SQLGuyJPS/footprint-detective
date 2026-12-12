@@ -1,6 +1,6 @@
 # Footprint Detective — Project Spec
 
-Status: **Draft v0.1** (2026-12-12). The items marked *Open* in section 11 need a decision from the workshop lead before or during the build.
+Status: **Draft v0.2** (2026-12-12). The open questions from v0.1 are resolved; see the decision log in section 11.
 
 ## 1. Purpose
 
@@ -59,29 +59,29 @@ The lesson: one post rarely gives much away, but **posts taken together can reve
 ### Hosting
 
 - The deployable site is **only the `site/` folder**. Facilitator materials (and the answer key) live outside it, so teens can't find the answers by poking around the hosted URL.
-- Hosted option: GitHub Pages, deployed from `site/` by a small GitHub Actions workflow (added during the build). Note: Pages on a free GitHub plan requires a **public** repo. See *Open* question Q5.
+- Hosted option: GitHub Pages, deployed from `site/` by a small GitHub Actions workflow (added during the build). The repo is public, which free GitHub Pages requires (decision D5).
 - Offline option: copy `site/` to a USB stick or laptop and open `site/index.html`.
 - Keep the site out of search engines with `<meta name="robots" content="noindex, nofollow">` on every page and a `site/robots.txt` that disallows everything.
 
 ## 5. Design: the fictional platform
 
-- **Platform name: "Hivefeed"** (placeholder; see Q1). The name, colors, and logo are original. **It must not copy the name, logo, colors, icons, or trade dress of Instagram, TikTok, Snapchat, or any real app.** It should *feel* like a typical photo-sharing app (square photo grid, round avatar, likes and comments) without being a copy of any one app.
-- Logo: a simple original hexagon mark in inline SVG.
-- Palette: warm honey or amber accent on a white or neutral background. Final values are set in CSS custom properties.
-- **Fictional-site notice**: a slim, always-visible strip at the top or bottom: *"Hivefeed is a fictional site made for the Footprint Detective workshop. Mason and everything on this page are made up."* It stays subtle enough not to break the game, but is always present.
+- **Platform name: "Snapgram"** (decision D1). The name is a playful blend that teens will recognize as "a social app", but the logo, colors, and icons must be original. **It must not copy the logo, colors, icons, or trade dress of Instagram, Snapchat, TikTok, or any real app.** In particular, avoid Snapchat's yellow and ghost, and Instagram's purple-to-orange gradient and camera glyph. It should *feel* like a typical photo-sharing app (square photo grid, round avatar, likes and comments) without being a copy of any one app.
+- Logo: a simple original mark in inline SVG (for example, a rounded square with a speech-bubble-shaped "S"). No camera or ghost shapes.
+- Palette: a teal accent with a coral highlight on a white or neutral background. Final values are set in CSS custom properties.
+- **Fictional-site notice**: a slim, always-visible strip at the top or bottom: *"Snapgram is a fictional site made for the Footprint Detective workshop. Mason and everything on this page are made up."* It stays subtle enough not to break the game, but is always present.
 - Interactive bits (like heart, follow button) may toggle visually for realism, but they change nothing, store nothing, and send nothing.
 
 ### Page anatomy
 
-1. Top bar: Hivefeed logo, and a decorative (non-working) search icon and menu icon.
+1. Top bar: Snapgram logo, and a decorative (non-working) search icon and menu icon.
 2. Profile header: avatar, display name, @handle, a **"Public account"** badge (deliberate, because it's part of the lesson), stats (posts, followers, following), and bio.
 3. Highlights row (optional, decorative): circles labeled *Hockey 🏒*, *Biscuit 🐶*, *Lake '26*.
 4. Post grid: 3 columns of square thumbnails, newest first.
-5. Post detail (modal or full-screen on phones): photo, caption, location tag, date, like count, and 2–4 comments. Previous/next arrows and a close button.
+5. Post detail (modal or full-screen on phones): photo, caption, location tag, the full date with the weekday (for example "Friday, July 10, 2026", so teams can work out "heading out sunday"), like count, and 2–4 comments. Previous/next arrows and a close button.
 
 ## 6. Content: persona and planted clues
 
-Everything below is **fictional**. Names, town, school, rink, and street were chosen to sound ordinary but are not meant to match any real person or place. Before the build, quickly search the main names to rule out an unlucky match with a real local teen, school, or business (see Q2).
+Everything below is **fictional**. Names, town, school, rink, and street were chosen to sound ordinary but are not meant to match any real person or place. The workshop lead approved these names (decision D2).
 
 ### Persona
 
@@ -92,7 +92,7 @@ Everything below is **fictional**. Names, town, school, rink, and street were ch
 | Town | Harlow Springs (fictional) |
 | School | Harlow Springs High School ("HSHS"), sophomore, class of 2029 |
 | Team | Harlow Springs Hawks JV ice hockey, jersey **#44** |
-| Rink | Frostline Ice Arena, practice **every Tuesday at 6:00 pm** |
+| Rink | Frostline Ice Arena, practice **every Tuesday night** |
 | Home | 1127 Larkspur Ln (moved in June 2026) |
 | Pet | Golden retriever named **Biscuit** |
 | Birthday | **March 14, 2011** (turned 15 on 2026-03-14) |
@@ -108,21 +108,22 @@ Each post is mainly about one clue. Captions, location tags, dates, and comments
 | # | Date | Photo | Caption (draft) | Location tag | Clues (IDs from the table below) |
 |---|---|---|---|---|---|
 | 8 | Sat 2026-11-21 | Mason in a green and gold Hawks jersey, **WHITAKER 44** on the back, on the ice after a game | "JV W 5-2!! first goal of the season 🚨🏒" | Frostline Ice Arena | C1, C5, C13 |
-| 7 | Tue 2026-11-03 | Rink entrance at night with the **Frostline Ice Arena** sign, hockey bag | "every tuesday at the rink 🏒 6pm come watch practice lol" | Frostline Ice Arena | C6, C14 |
+| 7 | Tue 2026-11-03 | Rink entrance at night with the **Frostline Ice Arena** sign, hockey bag | "every tuesday night at the rink 🏒 come watch practice lol" | Frostline Ice Arena | C6, C14 |
 | 6 | Sat 2026-09-26 | Mason holding a **learner's permit** (fake, stylized design; thumb partly covers it, DOB and part of the address readable) | "officially legal to drive!! (with mom in the car 😅)" | — | C2, C7, C12 |
 | 5 | Wed 2026-08-19 | Mirror selfie in a **Harlow Springs Hawks hoodie** with "HSHS" | "first day of sophomore year 😤" | Harlow Springs High School | C3, C4 |
 | 4 | Fri 2026-07-24 | Golden retriever with a bandana that says **BISCUIT** | "happy gotcha day to the goodest boy, Biscuit 🐶 3 years!!" | — | C9 |
-| 3 | Fri 2026-07-10 | Packed SUV in the driveway, coolers, fishing rods | "LAKE WEEK 🎣 gone july 12-19, house is all Biscuit's now (neighbor's feeding him lol)" | Harlow Springs | C11, C7 (driveway matches post 2) |
+| 3 | Fri 2026-07-10 | Packed SUV in the driveway, coolers, fishing rods | "LAKE WEEK 🎣 heading out sunday!! a whole week of no wifi lol. biscuit's in charge of the house (neighbor's feeding him)" | Harlow Springs | C11, C7 (driveway matches post 2) |
 | 2 | Sat 2026-06-06 | Mason grinning in front of a house. A green **LARKSPUR LN** street sign is in frame, and the mailbox reads **1127** | "NEW HOUSE!!! finally my own room 🏠🙌" | Harlow Springs | C7, C8 |
 | 1 | Sat 2026-03-14 | Birthday cake with "15" candles | "15 today 🎂 thanks for all the bday wishes!!" | — | C2, C10 |
 
-Posts 3 (lake trip) and 6 (learner's permit) go beyond the six clue types in the original brief. See Q4.
+Posts 3 (lake trip) and 6 (learner's permit) go beyond the six clue types in the original brief and were approved (decision D4).
+
+**Keep the clues a little subtle.** Captions should sound like a real teen, not like a list of facts. Teens rarely post exact dates or times, so the clues are implied: post 3 says "heading out sunday" and "a whole week" and the reader works out the dates from the post date. Post 7 says "tuesday night", not a clock time.
 
 **Comments** (2–4 per post, written during the build). Planned comment clues:
 
 - Post 1: `ruth.kowalski`: "Happy birthday to my favorite grandson!! Love, Grandma 💕" (C10)
 - Post 8: a teammate, `@tyler_b17`: "sick goal bro, see u tues" (backs up C6, and shows that friends leak info too, C13)
-- Post 7 or 8: **red-flag stranger** `@coach.dan.elite`: "great skating kid, you've got real talent. DM me about a private training spot 👀" (C15, see Q3)
 - Others: harmless friend chatter ("W", "biscuit!!! 😭") so the clues don't stand out too much.
 
 ### Clue catalog (this drives the answer key)
@@ -134,25 +135,24 @@ Posts 3 (lake trip) and 6 (learner's permit) go beyond the six clue types in the
 | C3 | School | Hoodie, bio "HSHS", location tag | Know where he is every weekday, pretend to be a classmate or parent |
 | C4 | Grade and graduation year | "sophomore", "'29" | Narrow down his age and class, plan a believable "I'm in your grade" story |
 | C5 | Team and jersey number | Jersey, bio | Pick him out at games, make up shared interests; 44 is a likely piece of his passwords |
-| C6 | Weekly routine: time and place | Post 7 caption + tag, teammate comment | Know exactly where he'll be every Tuesday at 6 pm. **This is the most dangerous clue.** |
+| C6 | Weekly routine: time and place | Post 7 caption + tag, teammate comment ("see u tues") | Know where he'll be every Tuesday night, and that he leaves the rink after dark. **This is the most dangerous clue.** |
 | C7 | Home address | Street sign + mailbox number (post 2), permit (post 6), driveway (post 3) | Show up at his house, send mail, use the address in scams |
 | C8 | Town | Location tags | Narrows everything else down to one place |
 | C9 | Pet's name | Post 4, bio | A common password and security question ("first pet's name") |
 | C10 | Family name (mom's maiden name) | Grandma's comment on post 1 | A classic bank security question; also helps target relatives in scams |
-| C11 | Dates the house will be empty | Post 3 caption | Burglary while the family is away |
+| C11 | Dates the house will be empty | Post 3 caption ("heading out sunday", "a whole week") + the post date (Fri, July 10): gone about July 12–19 | Burglary while the family is away |
 | C12 | Photo of a government ID | Post 6 | Identity theft, fake accounts, proof of age for scams |
 | C13 | Friends and teammates | Tags and comments | Get to Mason through his friends, or get to his friends through him |
 | C14 | Real-time location tagging | Location tag posted *while there* | Know where he is right now, not just in general |
-| C15 | A stranger offering "opportunities" | Comment on a hockey post | A classic grooming opener: flattery, then moving the chat to private DMs |
 
 ### "Chain the clues" moments (for the debrief)
 
 - **Exact DOB** = the date of post 1 + "15 today". Also listed in the bio and readable on the permit.
 - **Full home address** = street sign + mailbox number + town tag (+ permit).
-- **When the house is empty** = address (post 2) + lake trip dates (post 3).
-- **Where he'll be and when** = Tuesday 6 pm + rink name + jersey #44 to spot him on the ice.
+- **When the house is empty** = address (post 2) + post 3's date (Fri, July 10) + "heading out sunday" + "a whole week" = gone about July 12–19.
+- **Where he'll be and when** = "tuesday night" + rink name + jersey #44 to spot him on the ice + teammate's "see u tues".
 - **Security-question set** = pet name + mom's maiden name + birthday + school, which covers most "forgot password" questions.
-- **Grooming script** = name + team + talent flattery + "DM me" (C1 + C5 + C15).
+- **A believable approach** = name + team + jersey number + last game's score (C1 + C5 + post 8). A stranger could open with "Hey Mason, nice goal on Saturday!" and sound like someone he knows.
 
 ## 7. Facilitator materials
 
@@ -197,12 +197,12 @@ Both are self-contained HTML pages with print styles in `facilitator/`. They are
 ## 9. Safety and ethics guardrails
 
 - **Fictional only.** No photos of real teens, including youth group members. AI-generated people only.
-- **No real platform branding.** Hivefeed is original.
+- **No real platform branding.** Snapgram is original.
 - **No real places tied to the persona.** Town, school, rink, and street stay fictional.
 - **The fake learner's permit** must be an obviously stylized, made-up design: no real state name, seal, layout, or barcode. It must not work as a template for a real ID.
 - **No data collection**: no forms, cookies, local storage of user input, analytics, or third-party requests.
 - **Not indexed**: `noindex` meta tag and `robots.txt`.
-- The predator-related content (C15 and the debrief) is educational and non-graphic, focused on recognizing warning signs and telling a trusted adult.
+- The predator-related content (the debrief discussion) is educational and non-graphic, focused on recognizing warning signs and telling a trusted adult. The site itself has no stranger or grooming comments (decision D3).
 
 ## 10. Verification
 
@@ -213,16 +213,17 @@ Both are self-contained HTML pages with print styles in `facilitator/`. They are
 - Test the photo swap: drop in a test `.jpg` for one slot and confirm it replaces the placeholder.
 - Print-preview both facilitator pages in black and white.
 
-## 11. Open questions
+## 11. Decision log
 
-| # | Question | Current default |
-|---|---|---|
-| Q1 | Platform name: is "Hivefeed" OK? | Hivefeed |
-| Q2 | Persona and place names (Mason Whitaker, Harlow Springs, Frostline Ice Arena, Larkspur Ln): OK, or would you rather use names that don't sound like your area? | As listed |
-| Q3 | Include the red-flag stranger comment (C15, grooming warning sign)? Recommended for the "predator" half of the lesson, but your call for your group. | Included |
-| Q4 | Keep the two extra posts beyond your list: lake trip with empty-house dates (C11) and learner's permit photo (C12)? | Included (8 posts total) |
-| Q5 | Is a **public** GitHub repo OK for free GitHub Pages hosting? The answer key lives in the repo, so a curious teen could find it there. Alternatives: a private repo with a paid plan, Netlify drag-and-drop, or offline only. | Decide before the deploy step |
-| Q6 | Worksheet paper size: US Letter? | US Letter |
+| # | Decision (2026-12-12) |
+|---|---|
+| D1 | Platform name is **Snapgram**, with original logo, colors, and icons. |
+| D2 | Persona and place names stay as listed (Mason Whitaker, Harlow Springs, Frostline Ice Arena, Larkspur Ln). |
+| D3 | **No** red-flag stranger comment on the site. The predator angle is covered in the debrief. |
+| D4 | Keep both extra posts (lake trip, learner's permit). The lake trip caption implies the dates instead of stating them. |
+| D5 | A **public** GitHub repo is fine for GitHub Pages hosting. |
+| D6 | The worksheet prints on **US Letter**. |
+| D7 | Keep clues subtle: no exact dates or clock times in captions. Readers work them out from post dates and context. |
 
 ## 12. Build phases
 
@@ -231,6 +232,6 @@ Both are self-contained HTML pages with print styles in `facilitator/`. They are
 3. **Placeholder SVGs** for all 9 slots, and the jpg→svg fallback.
 4. **Facilitator pages**: clue data, answer key, worksheet, print styles.
 5. **Polish and verification**: screenshots at all widths, offline check, clue checklist.
-6. **Deploy** (after Q5): GitHub Pages workflow or an offline zip.
+6. **Deploy**: GitHub Pages workflow from `site/`, plus an offline zip.
 7. **Photo swap**: the workshop lead adds AI photos; text overlays are added if needed.
 8. *(Later, optional)* reveal mode, "after" profile.
