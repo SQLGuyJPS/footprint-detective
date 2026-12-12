@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080">
+  <!-- Placeholder: post 2, new house with street sign and mailbox (fictional). Replace with post-02-new-house.jpg. -->
+  <rect width="1080" height="1080" fill="#a9d8f0"/>
+  <g fill="#fff" opacity=".9"><ellipse cx="640" cy="110" rx="110" ry="34"/><ellipse cx="700" cy="90" rx="70" ry="34"/><ellipse cx="930" cy="170" rx="90" ry="26"/></g>
+  <!-- house -->
+  <path d="M360 360 600 170 840 360Z" fill="#4f4650"/>
+  <path d="M390 350h420v410H390z" fill="#b9cbd6"/>
+  <g stroke="#a7bac6" stroke-width="4"><path d="M390 400h420M390 450h420M390 500h420M390 550h420M390 600h420M390 650h420M390 700h420"/></g>
+  <path d="M820 480 940 400 1060 480Z" fill="#4f4650"/>
+  <path d="M830 480h220v280H830z" fill="#b9cbd6"/>
+  <path d="M860 540h160v220H860z" fill="#f4f4f2"/>
+  <g stroke="#d8dbd9" stroke-width="5"><path d="M860 595h160M860 650h160M860 705h160"/></g>
+  <g fill="#e8f4fb" stroke="#fff" stroke-width="10"><rect x="430" y="400" width="110" height="100"/><rect x="660" y="400" width="110" height="100"/><rect x="430" y="580" width="110" height="100"/></g>
+  <path d="M485 400v100M715 400v100M485 580v100" stroke="#fff" stroke-width="6"/>
+  <path d="M680 600h90v160h-90z" fill="#c8423a"/>
+  <circle cx="755" cy="685" r="6" fill="#f2d27a"/>
+  <!-- moving boxes -->
+  <g stroke="#9a6a3c" stroke-width="3"><rect x="575" y="690" width="95" height="75" fill="#c99560"/><rect x="595" y="635" width="70" height="55" fill="#d4a46f"/></g>
+  <!-- lawn, sidewalk, road -->
+  <path d="M0 760h1080v210H0z" fill="#79c06a"/>
+  <path d="M860 760h160l40 210H820z" fill="#cfcfc8"/>
+  <path d="M0 960h1080v45H0z" fill="#dcdcd4"/>
+  <path d="M0 1005h1080v75H0z" fill="#6d7377"/>
+  <!-- street sign -->
+  <path d="M142 150h18v820h-18z" fill="#7d8890"/>
+  <rect x="20" y="110" width="440" height="104" rx="12" fill="#1d7a46"/>
+  <rect x="30" y="120" width="420" height="84" rx="8" fill="none" stroke="#fff" stroke-width="5"/>
+  <text x="240" y="182" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="700" font-size="58" fill="#fff" text-anchor="middle" textLength="370" lengthAdjust="spacingAndGlyphs">LARKSPUR LN</text>
+  <!-- Mason, thumbs up -->
+  <path d="M415 930h52l4-125h-60zM473 930h52l-4-125h-52z" fill="#3c5a86"/>
+  <path d="M405 930h66v22h-72zM469 930h66l6 22h-72z" fill="#2b2b2b"/>
+  <path d="M395 640c0-30 30-50 75-50s75 20 75 50v170H395Z" fill="#2f7d4c"/>
+  <path d="M398 650c-28 50-35 110-30 160" fill="none" stroke="#2f7d4c" stroke-width="40" stroke-linecap="round"/>
+  <circle cx="368" cy="815" r="20" fill="#f1c29b"/>
+  <path d="M540 650c35 20 60 45 75 70" fill="none" stroke="#2f7d4c" stroke-width="40" stroke-linecap="round"/>
+  <path d="M615 725v-50" fill="none" stroke="#f1c29b" stroke-width="34" stroke-linecap="round"/>
+  <rect x="586" y="618" width="62" height="58" rx="18" fill="#f1c29b"/>
+  <path d="M590 637h40M590 655h40" stroke="#d9a07a" stroke-width="5" stroke-linecap="round"/>
+  <rect x="592" y="570" width="24" height="62" rx="12" fill="#f1c29b"/>
+  <path d="M598 582h12" stroke="#d9a07a" stroke-width="4" stroke-linecap="round"/>
+  <g transform="translate(470 520) scale(.33) translate(-540 -500)"><ellipse cx="352" cy="520" rx="34" ry="52" fill="#eab48c"/><ellipse cx="728" cy="520" rx="34" ry="52" fill="#eab48c"/><ellipse cx="540" cy="500" rx="185" ry="210" fill="#f1c29b"/><path d="M355 470c-25-150 60-250 185-255 70-3 120 15 160 50 50 40 60 110 30 205-15-60-45-95-90-110-30 25-75 30-120 18-45 25-100 25-130 10-20 25-30 50-35 82Z" fill="#6b4226"/><path d="M440 455c20-14 45-16 65-6M575 449c20-10 45-8 65 6" fill="none" stroke="#5a3820" stroke-width="12" stroke-linecap="round"/><circle cx="473" cy="505" r="18" fill="#2f2118"/><circle cx="607" cy="505" r="18" fill="#2f2118"/><path d="M540 520c-8 30-12 45-2 52 8 5 18 3 24-2" fill="none" stroke="#c98c66" stroke-width="10" stroke-linecap="round"/><ellipse cx="430" cy="580" rx="34" ry="20" fill="#f29a86" opacity=".45"/><ellipse cx="650" cy="580" rx="34" ry="20" fill="#f29a86" opacity=".45"/><path d="M465 600c40 55 110 55 150 0Z" fill="#fff" stroke="#9b4d3c" stroke-width="10" stroke-linejoin="round"/></g>
+  <!-- mailbox -->
+  <path d="M906 800h20v170h-20z" fill="#5a4a3c"/>
+  <path d="M810 820V735c0-45 35-70 80-70h60c45 0 80 25 80 70v85Z" fill="#1d1f22"/>
+  <path d="M1030 700h14v70h-14z" fill="#d23b2f"/>
+  <text x="920" y="790" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-weight="700" font-size="84" fill="#fff" text-anchor="middle" textLength="180" lengthAdjust="spacingAndGlyphs">1127</text>
+</svg>

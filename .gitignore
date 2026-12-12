@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Local scratch (screenshots, raw photo exports before resizing)
+scratch/
+screenshots/
+*.psd
+*.xcf
+
+# Node (only if dev tooling is ever added)
+node_modules/

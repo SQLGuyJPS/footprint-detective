@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Answer Key · Footprint Detective (facilitator only)</title>
+  <style>
+    :root {
+      --ink: #172024;
+      --muted: #56656b;
+      --line: #c9d2d4;
+      --soft: #f1f5f5;
+      --accent: #0b7f77;
+      --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji";
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: var(--font); color: var(--ink); background: #fff; font-size: 15px; line-height: 1.45; }
+    .notice { margin: 0; padding: 7px 14px; font-size: 12px; text-align: center; color: #fff; background: #1c2b2e; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 24px 20px 48px; }
+    h1, h2, h3, p { margin: 0; }
+    header.top { display: flex; gap: 16px; align-items: center; padding-bottom: 14px; border-bottom: 3px solid var(--ink); }
+    header.top svg { width: 56px; height: 56px; flex: none; }
+    .kicker { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+    h1 { font-size: 28px; line-height: 1.15; }
+    .only { margin-left: auto; padding: 6px 10px; border: 2px solid var(--ink); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; text-align: center; }
+    h2 { margin: 28px 0 10px; font-size: 20px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+    .glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-top: 16px; }
+    .glance div { padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); font-size: 14px; }
+    .glance strong { display: block; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { padding: 7px 8px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+    thead th { background: var(--soft); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+    td.id { font-weight: 800; white-space: nowrap; }
+    .answer { display: block; margin-top: 2px; font-weight: 400; color: var(--muted); }
+    .star { font-weight: 800; }
+    tr.danger td { border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
+    .tag { display: inline-block; min-width: 34px; margin-right: 6px; padding: 0 5px; border: 1.5px solid var(--ink); border-radius: 4px; font-size: 12px; font-weight: 800; text-align: center; }
+    .tag--none { border-style: dashed; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+    .card { padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; break-inside: avoid; page-break-inside: avoid; }
+    .card h3 { font-size: 16px; }
+    .card .meta { margin-top: 2px; font-size: 13px; color: var(--muted); }
+    .card .caption { margin: 8px 0; padding: 6px 10px; border-left: 3px solid var(--ink); background: var(--soft); font-size: 14px; }
+    .card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 5px; font-size: 14px; }
+    .card li { display: flex; align-items: baseline; }
+    ol.chain, ol.debrief, ul.fixes { margin: 0; padding-left: 22px; display: grid; gap: 8px; }
+    ol.chain li { break-inside: avoid; }
+    ol.chain .result { font-weight: 800; }
+    .foot { margin-top: 28px; font-size: 12px; color: var(--muted); }
+
+    @page { size: letter; margin: 0.5in; }
+    @media print {
+      body { font-size: 10pt; color: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .notice { color: #000; background: #fff; border: 1px solid #000; font-size: 8.5pt; }
+      .wrap { max-width: none; padding: 10px 0 0; }
+      h1 { font-size: 20pt; }
+      h2 { font-size: 13pt; margin: 16px 0 6px; border-bottom-color: #000; break-after: avoid; page-break-after: avoid; }
+      .glance div, thead th, .card .caption { background: #fff; }
+      .glance div, th, td, .card { border-color: #000; }
+      table { font-size: 8.4pt; }
+      th, td { padding: 4px 6px; }
+      thead { display: table-header-group; }
+      tr { break-inside: avoid; page-break-inside: avoid; }
+      .glance { grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; }
+      .glance div { padding: 6px 8px; font-size: 9pt; }
+      .cards { grid-template-columns: 1fr 1fr; gap: 8px; }
+      .card { padding: 8px 10px; }
+      .card ul, .card .caption { font-size: 8.8pt; }
+      .card .caption { margin: 5px 0; padding: 3px 8px; }
+      ol.chain, ol.debrief, ul.fixes { gap: 4px; }
+      ul.fixes { display: block; columns: 2; column-gap: 24px; }
+      ul.fixes li { margin-bottom: 4px; break-inside: avoid; }
+      .glance, .muted, .answer, .card .meta, .foot { color: #000; }
+      .foot { display: none; }
+      .cards { gap: 6px; }
+      .card ul { gap: 3px; }
+    }
+  </style>
+</head>
+<body>
+  <p class="notice" role="note">Snapgram is a fictional site made for the Footprint Detective workshop. Mason and everything on this page are made up.</p>
+
+  <div class="wrap">
+    <header class="top">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="26" cy="26" r="17" fill="none" stroke="#172024" stroke-width="6"/><path d="M38.5 38.5 56 56" stroke="#172024" stroke-width="8" stroke-linecap="round"/><path d="M18 24a9 9 0 0 1 9-8" fill="none" stroke="#172024" stroke-width="3" stroke-linecap="round"/></svg>
+      <div>
+        <p class="kicker">Footprint Detective · Answer key</p>
+        <h1>Case File: @mase.whitaker44</h1>
+      </div>
+      <p class="only">Facilitator only<br>Don't hand to teams</p>
+    </header>
+
+    <div class="glance">
+      <div><strong>Clues to find</strong>14 (C1-C14). A strong team finds 10+ in 15-20 minutes.</div>
+      <div><strong>Most dangerous</strong>★ C6: every Tuesday night at the rink, leaving after dark.</div>
+      <div><strong>On the projector</strong>Add <b>#post-3</b> (any number 1-8) to the site address to open one post.</div>
+      <div><strong>Post numbers</strong>1 is the oldest, 8 the newest. The grid shows newest first.</div>
+    </div>
+
+    <section>
+      <h2>Clue catalog</h2>
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Clue (answer)</th><th>Where to find it</th><th>How it could be misused</th><th>How to protect yourself</th></tr>
+        </thead>
+        <tbody id="catalog"></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Chain the clues</h2>
+      <p style="margin-bottom:8px">These only show up when teams combine posts. Ask teams which ones they found.</p>
+      <ol class="chain" id="chains"></ol>
+    </section>
+
+    <section class="posts-section">
+      <h2>Post by post</h2>
+      <div class="cards" id="posts"></div>
+    </section>
+
+    <section>
+      <h2>Debrief prompts</h2>
+      <ol class="debrief" id="debrief"></ol>
+    </section>
+
+    <section>
+      <h2>How to protect yourself (take-home list)</h2>
+      <ul class="fixes" id="fixes"></ul>
+    </section>
+
+    <p class="foot">Sources: clue data from facilitator/data/clues.js; captions and dates from site/data/profile.js. Everything in this activity is fictional.</p>
+  </div>
+
+  <script src="../site/data/profile.js"></script>
+  <script src="data/clues.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      var C = window.FOOTPRINT_CLUES;
+      var P = window.FOOTPRINT;
+      if (!C) { document.querySelector(".wrap").insertAdjacentHTML("beforeend", "<p><b>Could not load data/clues.js.</b></p>"); return; }
+
+      var DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+      var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+      function longDate(iso) {
+        var p = iso.split("-");
+        var d = new Date(+p[0], +p[1] - 1, +p[2]);
+        return DAYS[d.getDay()] + ", " + MONTHS[d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear();
+      }
+      function el(tag, cls, text) {
+        var n = document.createElement(tag);
+        if (cls) n.className = cls;
+        if (text != null) n.textContent = text;
+        return n;
+      }
+      function tag(id) { return el("span", "tag" + (id ? "" : " tag--none"), id || "+"); }
+
+      // Catalog
+      var body = document.getElementById("catalog");
+      C.clues.forEach(function (c) {
+        var tr = el("tr", c.mostDangerous ? "danger" : "");
+        tr.appendChild(el("td", "id", (c.mostDangerous ? "★ " : "") + c.id));
+        var name = el("td");
+        name.appendChild(el("strong", null, c.clue));
+        name.appendChild(el("span", "answer", c.answer));
+        tr.appendChild(name);
+        tr.appendChild(el("td", null, c.where));
+        tr.appendChild(el("td", null, c.misuse + (c.mostDangerous ? " This is the most dangerous clue." : "")));
+        tr.appendChild(el("td", null, c.fix));
+        body.appendChild(tr);
+      });
+
+      // Chains
+      var chains = document.getElementById("chains");
+      C.chains.forEach(function (ch) {
+        var li = el("li");
+        li.appendChild(el("strong", null, ch.title + ": "));
+        li.appendChild(document.createTextNode(ch.steps + " → "));
+        li.appendChild(el("span", "result", ch.result));
+        chains.appendChild(li);
+      });
+
+      // Post by post (profile header first, then posts 1-8)
+      var cards = document.getElementById("posts");
+      function card(title, meta, caption, notes) {
+        var box = el("article", "card");
+        box.appendChild(el("h3", null, title));
+        if (meta) box.appendChild(el("p", "meta", meta));
+        if (caption) box.appendChild(el("p", "caption", "“" + caption + "”"));
+        var ul = el("ul");
+        notes.forEach(function (n) {
+          var li = el("li");
+          li.appendChild(tag(n.clue));
+          li.appendChild(el("span", null, n.note));
+          ul.appendChild(li);
+        });
+        box.appendChild(ul);
+        cards.appendChild(box);
+      }
+      var prof = P && P.profile;
+      card("Profile header", prof ? "@" + prof.handle + " · bio: " + prof.bio : "", "", C.profileNotes);
+      var posts = P && P.posts ? P.posts.slice().sort(function (a, b) { return a.id - b.id; }) : [];
+      Object.keys(C.postNotes).forEach(function (id) {
+        var post = posts.filter(function (p) { return String(p.id) === id; })[0];
+        var meta = post ? longDate(post.date) + (post.location ? " · Tagged: " + post.location : " · No location tag") : "";
+        card("Post " + id, meta, post ? post.caption : "", C.postNotes[id]);
+      });
+
+      // Debrief and fixes
+      C.debrief.forEach(function (q) { document.getElementById("debrief").appendChild(el("li", null, q)); });
+      C.quickFixes.forEach(function (f) { document.getElementById("fixes").appendChild(el("li", null, f)); });
+    })();
+  </script>
+</body>
+</html>

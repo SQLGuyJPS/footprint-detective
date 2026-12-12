@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080">
+  <!-- Placeholder: Mason's profile picture (fictional). Replace with avatar.jpg. -->
+  <rect width="1080" height="1080" fill="#bfe2ee"/>
+  <circle cx="880" cy="200" r="95" fill="#fff3c4"/>
+  <ellipse cx="160" cy="900" rx="320" ry="200" fill="#7fbf8e"/>
+  <ellipse cx="980" cy="920" rx="300" ry="190" fill="#8ccb98"/>
+  <!-- hoodie -->
+  <path d="M170 1080c20-250 170-330 370-330s350 80 370 330Z" fill="#2f7d4c"/>
+  <path d="M380 770c40 70 100 105 160 105s120-35 160-105c-50-25-100-35-160-35s-110 10-160 35Z" fill="#256a3f"/>
+  <path d="M500 860v120M580 860v120" stroke="#e9eef0" stroke-width="10" stroke-linecap="round"/>
+  <!-- neck -->
+  <path d="M470 640h140v120c-20 30-120 30-140 0Z" fill="#e0a67f"/>
+  <!-- ears -->
+  <ellipse cx="352" cy="520" rx="34" ry="52" fill="#eab48c"/>
+  <ellipse cx="728" cy="520" rx="34" ry="52" fill="#eab48c"/>
+  <!-- head -->
+  <ellipse cx="540" cy="500" rx="185" ry="210" fill="#f1c29b"/>
+  <!-- hair -->
+  <path d="M355 470c-25-150 60-250 185-255 70-3 120 15 160 50 50 40 60 110 30 205-15-60-45-95-90-110-30 25-75 30-120 18-45 25-100 25-130 10-20 25-30 50-35 82Z" fill="#6b4226"/>
+  <path d="M420 300c30-30 70-45 110-40M560 270c40 0 80 20 100 50M470 330c40-20 90-20 130 0" fill="none" stroke="#835232" stroke-width="12" stroke-linecap="round"/>
+  <!-- face -->
+  <path d="M440 455c20-14 45-16 65-6M575 449c20-10 45-8 65 6" fill="none" stroke="#5a3820" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="473" cy="505" r="17" fill="#2f2118"/>
+  <circle cx="607" cy="505" r="17" fill="#2f2118"/>
+  <circle cx="479" cy="499" r="5" fill="#fff"/>
+  <circle cx="613" cy="499" r="5" fill="#fff"/>
+  <path d="M540 520c-8 30-12 45-2 52 8 5 18 3 24-2" fill="none" stroke="#c98c66" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="430" cy="580" rx="34" ry="20" fill="#f29a86" opacity=".45"/>
+  <ellipse cx="650" cy="580" rx="34" ry="20" fill="#f29a86" opacity=".45"/>
+  <path d="M465 600c40 55 110 55 150 0Z" fill="#fff" stroke="#9b4d3c" stroke-width="9" stroke-linejoin="round"/>
+</svg>

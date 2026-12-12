@@ -1,0 +1,94 @@
+# Publish site/ (and only site/) to GitHub Pages, and build the offline zip.
+#
+# - Push to main: check site/, build the zip, deploy site/ to GitHub Pages.
+# - Push a tag like v1.0: also attach the zip to a GitHub Release.
+# - Run by hand from the Actions tab ("Run workflow") on main to redeploy.
+#
+# One-time setup: Settings > Pages > Build and deployment > Source: "GitHub Actions".
+# facilitator/ and docs/ are never published.
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Check site and build zip
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Check site/ before publishing
+        run: bash .github/scripts/check-site.sh
+
+      - name: Build offline zip
+        run: bash .github/scripts/build-offline-zip.sh dist
+
+      - name: Keep the offline zip as a run artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: footprint-detective-offline
+          path: dist/footprint-detective-offline.zip
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Package site/ for GitHub Pages
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    name: Deploy to GitHub Pages
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  release:
+    name: Attach zip to release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download the offline zip
+        uses: actions/download-artifact@v4
+        with:
+          name: footprint-detective-offline
+          path: dist
+
+      - name: Create or update the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          if gh release view "$TAG" --repo "$REPO" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/footprint-detective-offline.zip --repo "$REPO" --clobber
+          else
+            gh release create "$TAG" dist/footprint-detective-offline.zip --repo "$REPO" \
+              --title "Footprint Detective $TAG" \
+              --notes "Offline copy of the Snapgram profile site. Download footprint-detective-offline.zip, unzip it, and open index.html. No internet needed."
+          fi
